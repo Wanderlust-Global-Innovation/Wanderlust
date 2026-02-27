@@ -1,0 +1,4 @@
+project_id = "yoaoysgymxqkhrnxfgnl"
+
+[functions.travel-chat]
+verify_jwt = false

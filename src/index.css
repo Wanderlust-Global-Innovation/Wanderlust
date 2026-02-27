@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 30% 97%;
+    --foreground: 20 20% 12%;
+
+    --card: 40 25% 95%;
+    --card-foreground: 20 20% 12%;
+
+    --popover: 40 30% 97%;
+    --popover-foreground: 20 20% 12%;
+
+    --primary: 16 65% 55%;
+    --primary-foreground: 40 30% 97%;
+
+    --secondary: 155 30% 42%;
+    --secondary-foreground: 40 30% 97%;
+
+    --muted: 40 15% 90%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 35 80% 60%;
+    --accent-foreground: 20 20% 12%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 40 30% 97%;
+
+    --border: 30 15% 85%;
+    --input: 30 15% 85%;
+    --ring: 16 65% 55%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 40 25% 95%;
+    --sidebar-foreground: 20 20% 12%;
+    --sidebar-primary: 16 65% 55%;
+    --sidebar-primary-foreground: 40 30% 97%;
+    --sidebar-accent: 40 15% 90%;
+    --sidebar-accent-foreground: 20 20% 12%;
+    --sidebar-border: 30 15% 85%;
+    --sidebar-ring: 16 65% 55%;
+
+    /* Custom travel tokens */
+    --travel-warm: 16 65% 55%;
+    --travel-forest: 155 30% 42%;
+    --travel-sand: 40 40% 88%;
+    --travel-sky: 200 60% 60%;
+    --travel-sunset: 25 90% 62%;
+  }
+
+  .dark {
+    --background: 20 20% 8%;
+    --foreground: 40 20% 92%;
+
+    --card: 20 18% 12%;
+    --card-foreground: 40 20% 92%;
+
+    --popover: 20 18% 12%;
+    --popover-foreground: 40 20% 92%;
+
+    --primary: 16 65% 55%;
+    --primary-foreground: 40 30% 97%;
+
+    --secondary: 155 30% 42%;
+    --secondary-foreground: 40 30% 97%;
+
+    --muted: 20 15% 18%;
+    --muted-foreground: 40 10% 55%;
+
+    --accent: 35 80% 60%;
+    --accent-foreground: 20 20% 8%;
+
+    --destructive: 0 62% 30.6%;
+    --destructive-foreground: 40 20% 92%;
+
+    --border: 20 15% 20%;
+    --input: 20 15% 20%;
+    --ring: 16 65% 55%;
+
+    --sidebar-background: 20 18% 10%;
+    --sidebar-foreground: 40 20% 92%;
+    --sidebar-primary: 16 65% 55%;
+    --sidebar-primary-foreground: 40 30% 97%;
+    --sidebar-accent: 20 15% 18%;
+    --sidebar-accent-foreground: 40 20% 92%;
+    --sidebar-border: 20 15% 20%;
+    --sidebar-ring: 16 65% 55%;
+
+    --travel-warm: 16 65% 55%;
+    --travel-forest: 155 30% 42%;
+    --travel-sand: 40 30% 22%;
+    --travel-sky: 200 50% 45%;
+    --travel-sunset: 25 90% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .travel-gradient {
+    background: linear-gradient(135deg, hsl(var(--travel-warm)) 0%, hsl(var(--travel-sunset)) 50%, hsl(var(--travel-sky)) 100%);
+  }
+
+  .travel-gradient-text {
+    background: linear-gradient(135deg, hsl(var(--travel-warm)), hsl(var(--travel-sunset)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glass-card {
+    background: hsl(var(--card) / 0.7);
+    backdrop-filter: blur(16px);
+    border: 1px solid hsl(var(--border) / 0.5);
+  }
+}
